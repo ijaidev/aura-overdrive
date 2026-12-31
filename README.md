@@ -2,6 +2,10 @@
   <img src=".github/art/aura-overdrive.webp" width="100%" alt="Aura Overdrive">
 </p>
 
+<p align="center">
+  <a href="https://buymeacoffee.com/jaidev"><img src=".github/art/coffee.svg" width="264" alt="Buy me a coffee"></a>
+</p>
+
 <h3 align="center">One cut. Twelve soundtracks. Fifteen seconds.</h3>
 <p align="center">
   A Codex skill for beat-synced phonk edits. Bring footage or just a subject.<br>

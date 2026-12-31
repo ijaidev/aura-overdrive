@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.flac binary
+*.webp binary
+/.github export-ignore
+/test export-ignore

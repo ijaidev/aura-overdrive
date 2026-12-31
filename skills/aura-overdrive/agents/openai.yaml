@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aura Overdrive"
+  short_description: "Cut 15-second phonk edits with a ranked audio preview"
+  default_prompt: "Use $aura-overdrive to make a 15-second phonk edit and open a ranked soundtrack preview."

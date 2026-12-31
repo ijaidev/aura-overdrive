@@ -1,0 +1,22 @@
+# Only the reusable skill and its documentation belong in this repository.
+.aura/
+work/
+outputs/
+exports/
+renders/
+node_modules/
+.env
+.env.*
+*.onnx
+*.mp4
+*.m4v
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.h264
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
